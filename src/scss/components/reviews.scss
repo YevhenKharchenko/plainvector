@@ -1,19 +1,27 @@
 .reviews-section {
+  background: #637581;
+
   @include media(desktop) {
   }
 }
 
 .reviews-bg-wrapper {
   padding-top: 60px;
+  padding-bottom: 60px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
+  background-image: url(../img/reviews/reviews-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: top 128px center;
+  background-size: auto;
 
   @include media(desktop) {
     padding-top: 80px;
-    padding-bottom: 160px;
+    padding-bottom: 80px;
     max-width: 1440px;
-    position: relative;
+    background-image: url(../img/reviews/reviews-bg-desk.jpg);
+    background-position: top 126px center;
   }
 }
 
@@ -28,28 +36,28 @@
 }
 
 .reviews-title {
+  margin-bottom: 226px;
+
   @include media(desktop) {
+    margin-bottom: 592px;
   }
 }
 
 .reviews-list {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  margin-bottom: 9px;
+  gap: 24px;
 
   @include media(desktop) {
     flex-direction: row;
-    justify-content: center;
     gap: 32px;
-    margin-bottom: 0;
   }
 }
 
 .reviews-list-item {
-  background: #482e56;
-  border-radius: 20px;
-  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
   width: 100%;
 
   @include media(desktop) {
@@ -57,37 +65,9 @@
   }
 }
 
-.reviews-item-name-wrapper {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 16px;
-
-  @include media(desktop) {
-  }
-}
-
-.reviews-rating-img {
-  @include media(desktop) {
-  }
-}
-
-.reviews-item-name {
-  text-shadow: 0 3px 0 0 #111415;
-  font-family: 'Onest', sans-serif;
-  font-weight: 900;
-  font-size: 24px;
-  line-height: 1.3;
-  color: #fff;
-
-  @include media(desktop) {
-    font-size: 28px;
-  }
-}
-
 .reviews-item-text {
-  font-family: 'Rajdhani', sans-serif;
-  font-weight: 500;
+  font-family: 'Albert Sans', sans-serif;
+  font-weight: 300;
   font-size: 16px;
   line-height: 1.5;
   color: #fff;
@@ -97,14 +77,15 @@
   }
 }
 
-.reviews-img {
-  margin-left: auto;
-  margin-right: auto;
+.reviews-item-name {
+  font-family: 'Albert Sans', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: right;
+  color: #ece3c2;
 
   @include media(desktop) {
-    margin: 0;
-    position: absolute;
-    top: 17px;
-    left: 175px;
+    font-size: 20px;
   }
 }

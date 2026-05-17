@@ -1,5 +1,5 @@
 .faq-section {
-  background: #0676bd;
+  background: #ece3c2;
 
   @include media(desktop) {
   }
@@ -11,11 +11,16 @@
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
+  background-image: url(../img/faq/faq-bg-mob.png);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: auto;
 
   @include media(desktop) {
     padding-top: 80px;
     padding-bottom: 80px;
     max-width: 1440px;
+    background-image: url(../img/faq/faq-bg-desk.png);
   }
 }
 
@@ -26,33 +31,32 @@
 
 .faq-content-wrapper {
   @include media(desktop) {
-    display: flex;
-    flex-direction: row-reverse;
-    align-items: center;
-    gap: 92px;
   }
 }
 
 .faq-title {
+  color: #fff;
+  margin-bottom: 115px;
+
   @include media(desktop) {
+    margin-bottom: 48px;
   }
 }
 
 .faq-list {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 8px;
 
   @include media(desktop) {
     width: 100%;
     max-width: 640px;
+    margin-left: 288px;
   }
 }
 
 .faq-list-item {
-  background: #2d91d0;
-  border-radius: 20px;
-  padding: 16px;
+  padding-bottom: 8px;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -60,6 +64,10 @@
   margin-left: auto;
   margin-right: auto;
   transition: all 0.3s ease-in-out;
+
+  &:not(:last-child) {
+    border-bottom: 1px solid #637581;
+  }
 
   @include media(desktop) {
     margin: 0;
@@ -76,11 +84,11 @@
 }
 
 .faq-btn-text {
-  font-family: 'Rajdhani', sans-serif;
-  font-weight: 600;
+  font-family: 'Albert Sans', sans-serif;
+  font-weight: 500;
   font-size: 18px;
   line-height: 1.5;
-  color: #ffff67;
+  color: #455562;
   text-align: left;
 
   @include media(desktop) {
@@ -107,11 +115,11 @@
 }
 
 .faq-bottom-text {
-  font-family: 'Rajdhani', sans-serif;
-  font-weight: 500;
+  font-family: 'Albert Sans', sans-serif;
+  font-weight: 300;
   font-size: 16px;
   line-height: 1.5;
-  color: #fff;
+  color: #455562;
   max-height: 0;
   overflow: hidden;
   transition: all 0.3s ease-in-out;
@@ -123,7 +131,7 @@
 }
 
 .is-visible {
-  margin-top: 12px;
+  margin-top: 8px;
   max-height: 500px;
   opacity: 1;
 
@@ -139,13 +147,4 @@
 }
 
 .faq-list-item.faq-open .faq-btn-text {
-}
-
-.faq-img {
-  display: none;
-
-  @include media(desktop) {
-    display: block;
-    min-width: 381px;
-  }
 }
