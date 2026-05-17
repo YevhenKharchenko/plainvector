@@ -1,5 +1,5 @@
 .header {
-  background: #132f40;
+  background: #637581;
   padding: 6px 0;
   position: fixed;
   width: 100%;
@@ -7,7 +7,7 @@
   z-index: 10;
 
   @include media(desktop) {
-    padding: 2px 0;
+    padding: 8px 0;
   }
 }
 
@@ -45,9 +45,9 @@
 }
 
 .nav-list-link {
-  font-family: 'Rajdhani', sans-serif;
-  font-weight: 600;
-  font-size: 20px;
+  font-family: 'Albert Sans', sans-serif;
+  font-weight: 300;
+  font-size: 18px;
   line-height: 1.5;
   color: #fff;
   display: flex;
@@ -73,9 +73,11 @@
 }
 
 .menu-icon {
+  stroke: #fff;
 }
 
 .close-icon {
+  stroke: #fff;
 }
 
 .close-btn {
